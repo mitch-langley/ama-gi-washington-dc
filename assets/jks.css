@@ -1495,7 +1495,8 @@ a.eyebrow:hover::after {
   /* Source label: publication name, then date. */
 
   /* Stacked so a long publication name never strands the separator. */
-  .card-source {
+  .card-source,
+  .split-panel__text .featured-article__source {
     display: flex;
     flex-direction: column;
     gap: 0.1rem;
@@ -1508,11 +1509,13 @@ a.eyebrow:hover::after {
     color: var(--paper-faint, #97918a);
   }
 
-  .card-source > :first-child {
+  .card-source > :first-child,
+  .featured-article__source > :first-child {
     color: var(--gold, #c39b4e);
   }
 
-  .card-title {
+  .card-title,
+  .featured-article__title {
     margin: 0;
     font-size: var(--t-l, 1.125rem);
     font-weight: var(--w-medium, 500);
@@ -1520,7 +1523,13 @@ a.eyebrow:hover::after {
     text-wrap: pretty;
   }
 
-  .card-title a {
+  .featured-article__title {
+    font-size: var(--t-xl, 1.5rem);
+    line-height: 1.2;
+  }
+
+  .card-title a,
+  .featured-article__title a {
     text-decoration: none;
     color: var(--paper, #f2efe9);
   }
@@ -1531,6 +1540,10 @@ a.eyebrow:hover::after {
     position: absolute;
     inset: 0;
     z-index: 1;
+  }
+
+  .featured-article__title a:focus-visible {
+    text-decoration: underline;
   }
 
   .card-title a:focus-visible {
@@ -1562,7 +1575,8 @@ a.eyebrow:hover::after {
       border-color: var(--hairline-gold, #756039);
     }
 
-    .photo-card:hover .card-title a {
+    .photo-card:hover .card-title a,
+    .featured-article__title a:hover {
       text-decoration: underline;
       color: var(--gold-bright, #e0bf7d);
     }
