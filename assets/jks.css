@@ -1277,6 +1277,44 @@ a.eyebrow:hover::after {
     }
   }
 
+  /* Australia delegation feature */
+
+  .australia-feature > .container {
+    padding-block: var(--space-l, 2.5rem);
+  }
+
+  .australia-feature .split-panel__text h2 {
+    font-size: var(--t-xl, 1.5rem);
+    line-height: 1.25;
+  }
+
+  .australia-feature .split-panel__text p:not(.eyebrow) {
+    font-size: var(--t-m, 1rem);
+  }
+
+  .australia-feature__photo {
+    min-inline-size: 0;
+    margin: 0;
+  }
+
+  .australia-feature__photo > a {
+    display: block;
+  }
+
+  .australia-feature__photo img {
+    aspect-ratio: 4 / 3;
+    object-position: center 30%;
+  }
+
+  .australia-feature__photo figcaption {
+    margin-block-start: var(--space-xs, 0.6rem);
+    font-size: var(--t-xs, 0.8125rem);
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--paper-dim, #bdb8ad);
+    text-align: start;
+  }
+
   /* Publication cards and biography gallery */
 
   .card-grid-4,
